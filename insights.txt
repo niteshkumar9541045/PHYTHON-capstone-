@@ -1,0 +1,16 @@
+Total revenue: Rs.8180.00
+Average bill: Rs.102.25
+Number of orders: 80
+Best seller: Tea (39 units)
+Peak revenue hour: 12:00
+Highest revenue category: Meals
+
+Best sellers (units):
+Tea: 39
+Samosa: 38
+Veg Thali: 32
+Veg Sandwich: 28
+Fried Rice: 18
+Noodles: 16
+Veg Burger: 12
+Cold Coffee: 12
